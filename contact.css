@@ -1,0 +1,208 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+/* Reset / base */
+html, body, h1, h2, h3, p, ul, li, form, input, textarea, button {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fdf6e3;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header#main-header {
+  background-color: #6f4e37;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.title {
+  font-family: 'Lobster', cursive;
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+/* Navigation */
+nav .nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 8px;
+  padding-left: 0;
+}
+
+nav .nav-list li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+nav .nav-list li a:hover {
+  color: #ffebcd;
+}
+
+/* Main sections (shared look for contact page sections) */
+main section {
+  background-color: #fffaf0;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+.section-title {
+  color: #6f4e37;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+/* Contact form */
+#contact-form form,
+#recommendations form {
+  display: block;
+  max-width: 700px;
+  width: 100%;
+}
+
+#contact-form label,
+#recommendations label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#recommendations input[type="text"],
+#recommendations textarea,
+#recommendations input[type="email"],
+#contact-form textarea {
+  width: 100%;
+  max-width: 560px;
+  padding: 8px;
+  margin: 6px 0 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  background: #fff;
+  color: #222;
+}
+
+/* Keep textarea visually similar */
+#contact-form textarea,
+#recommendations textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Submit buttons */
+#contact-form input[type="submit"],
+#recommendations input[type="submit"] {
+  background-color: #6f4e37;
+  color: #fff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+#contact-form input[type="submit"]:hover,
+#recommendations input[type="submit"]:hover {
+  background-color: #8b5e3c;
+}
+
+/* Location iframe — visible coffee-brown border */
+#location iframe {
+  width: 100%;
+  max-width: 700px;
+  height: 300px;
+  border: 4px solid #6f4e37; /* coffee brown */
+  border-radius: 8px;
+  display: block;
+  margin-top: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+/* Social icons */
+#social img {
+  vertical-align: middle;
+  margin-right: 8px;
+  border-radius: 4px;
+}
+
+/* FAQ articles */
+#faq article {
+  margin: 10px 0;
+  padding: 10px;
+  background: rgba(255,250,240,0.9);
+  border-radius: 6px;
+  border-left: 4px solid rgba(111,78,55,0.12);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #6f4e37;
+  color: #fff;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+footer a {
+  color: #ffebcd;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Subtle background image */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-image: url('../images/coffee-bg.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  opacity: 0.04;
+  z-index: -1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 720px) {
+  .title {
+    font-size: 2rem;
+  }
+  nav .nav-list {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  #contact-form input[type="text"],
+  #contact-form input[type="email"],
+  #recommendations input[type="text"],
+  #recommendations textarea,
+  #contact-form textarea {
+    max-width: 100%;
+  }
+  #location iframe {
+    height: 240px;
+  }
+}

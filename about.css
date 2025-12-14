@@ -1,0 +1,136 @@
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+/* Reset basics */
+body, h1, h2, h3, p, ul, li {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page base */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fdf6e3;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header#main-header {
+  background-color: #6f4e37;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.title {
+  font-family: 'Lobster', cursive;
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+/* Navigation */
+nav .nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 8px;
+  padding-left: 0;
+}
+
+nav .nav-list li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+nav .nav-list li a:hover {
+  color: #ffebcd;
+}
+
+/* Main content sections */
+main section {
+  background-color: #fffaf0;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+.section-title {
+  color: #6f4e37;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+/* Images inside main */
+main img {
+  display: block;
+  max-width: 100%;
+  margin: 10px 0 0 0;
+  border-radius: 10px;
+  border: 2px solid #6f4e37;
+}
+
+/* Lists inside main */
+main ul {
+  list-style-type: square;
+  margin-left: 20px;
+}
+
+main li {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #6f4e37;
+  color: #fff;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+footer a {
+  color: #ffebcd;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Optional subtle background image (keeps content readable) */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-image: url('../images/coffee-bg.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  opacity: 0.04;
+  z-index: -1;
+}
+
+/* Small-screen adjustments */
+@media (max-width: 720px) {
+  .title {
+    font-size: 2rem;
+  }
+  nav .nav-list {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+}
